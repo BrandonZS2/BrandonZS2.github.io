@@ -1,6 +1,6 @@
 # Brandon Salgado's Portfolio
 
-I am third year student majoring in electrical engineering and attending at Cal State Fullerton 
+I am third year student currently majoring in electrical engineering and attending at Cal State Fullerton 
 
 # Favorite Labs of CPSC 120A
 
