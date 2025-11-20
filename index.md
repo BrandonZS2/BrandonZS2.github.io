@@ -2,8 +2,6 @@
 
 I am third year student majoring in electrical engineering and attending at Cal State Fullerton 
 
-
-
 # Favorite Labs of CPSC 120A
 
 * Lab 3 Part 1 
